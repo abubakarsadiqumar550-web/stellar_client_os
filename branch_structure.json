@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "feat/issue-886-feat-frontend-campaign-sustainability-score",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "feat/issue-886-feat-frontend-campaign-sustainability-score": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "feat/issue-886-feat-frontend-campaign-sustainability-score",
+    "origin"
+  ]
+}
